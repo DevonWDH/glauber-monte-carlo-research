@@ -32,10 +32,10 @@ The model was deliberately simplified: for example, minimum nucleon separation a
 
 ## Contribution and provenance
 
-I was one of four coauthors of the 2023 manuscript. The simulation and manuscript were collaborative work; this summary does not claim sole authorship of the implementation or results.
+I was one of four coauthors of the 2023 manuscript. My individual contributions were reviewing the relevant scientific literature and implementing the Woods–Saxon nuclear-density model in Python. The broader simulation and manuscript were collaborative work; this summary does not claim sole authorship of the implementation or results.
 
 References consulted in the team manuscript include published descriptions of the PHOBOS Glauber Monte Carlo model and scientific studies of collision geometry and triangular flow.
 
-This repository presents an attributed research summary. The coauthored manuscript, original shared code, and figures are not included here.
+[Read the full eight-page coauthored research manuscript](Python_Implementation_of_Glauber_Monte_Carlo_Model.pdf). The public copy preserves the paper and its original figures, with the corresponding author's contact email omitted. The original shared source code is not included.
 
 **AI disclosure:** Codex helped prepare this portfolio summary from the historical manuscript. No claim is made that agentic AI was used in the original project.
