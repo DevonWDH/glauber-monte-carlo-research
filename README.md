@@ -4,7 +4,7 @@
 
 [Portfolio index](https://github.com/DevonWDH/agentic-ai-portfolio)
 
-This early research project investigated the initial collision geometry of heavy ions using a Python implementation of the Glauber Monte Carlo model. The team's manuscript, *Python Implementation of Glauber Monte Carlo Model*, describes the simulation, comparisons to established calculations, and an exploratory event-shape metric. This is a historical scientific research example, not a claim of agentic AI use in the original project.
+This early research project investigated the initial collision geometry of heavy ions using a Python implementation of the Glauber Monte Carlo model. The team's manuscript, *Python Implementation of Glauber Monte Carlo Model*, describes the simulation, comparisons to established calculations, and an exploratory event-shape metric. The project was developed before the widespread adoption of GPT-based tools and did not use GPT or agentic AI.
 
 ## Research question
 
@@ -38,4 +38,4 @@ References consulted in the team manuscript include published descriptions of th
 
 [Read the full eight-page coauthored research manuscript](Python_Implementation_of_Glauber_Monte_Carlo_Model.pdf). The public copy preserves the paper and its original figures, with the corresponding author's contact email omitted. The original shared source code is not included.
 
-**AI disclosure:** Codex helped prepare this portfolio summary from the historical manuscript. No claim is made that agentic AI was used in the original project.
+**AI disclosure:** Codex helped prepare this portfolio summary from the historical manuscript. No GPT-based or agentic AI tools were used in the original project.
